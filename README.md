@@ -40,7 +40,9 @@ An interactive digital exploration of ancient Indian perfumery,
 combining traditional knowledge with a fragrance recommendation
 engine.
 
-**Technologies:** React, JavaScript, CSS, Vite
+**Technologies:** React, JavaScript, Three.js, GSAP, D3 Geo, Recharts, Vite
+
+[🚀 Live Demo](https://vipulravikumar.github.io/gandha/) · [💻 Source Code](https://github.com/vipulravikumar/gandha)
 
 ## Learning Goals
 
