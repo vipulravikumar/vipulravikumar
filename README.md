@@ -57,7 +57,7 @@ engine.
 **RV College of Engineering, Bengaluru**
 
 B.E. in Computer Science and Engineering  
-2023 — 2027 (Expected)
+2023 — 2027
 
 ---
 
