@@ -61,4 +61,4 @@ B.E. in Computer Science and Engineering
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/vipul-ravikumar-73066a438)
+[LinkedIn](https://www.linkedin.com/in/vipulravikumar)
