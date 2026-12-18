@@ -30,7 +30,9 @@ solve real-world problems.
 An interactive 3D simulation of RAID storage systems, demonstrating
 disk failures, data redundancy and recovery mechanisms.
 
-**Technologies:** JavaScript, Three.js, Chart.js, Vite
+**Technologies:** JavaScript, Three.js, WebGPU, Chart.js, Vite
+
+[🚀 Live Demo](https://vipulravikumar.github.io/raidvision-3d/) · [💻 Source Code](https://github.com/vipulravikumar/raidvision-3d)
 
 ### GANDHA
 
